@@ -1,0 +1,15 @@
+*{
+box-sizing: border-box;
+padding: 0%;
+margin: 0%;
+}
+
+body{
+    background-color: #dd8c12;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+main{
+    margin: 25px;
+    background-color: antiquewhite;
+}
